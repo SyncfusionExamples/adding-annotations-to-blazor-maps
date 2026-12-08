@@ -10,7 +10,7 @@ This sample demonstrates how to use the Syncfusion [Blazor Maps](https://www.syn
 - Shows how custom annotation content can be displayed over map layers.
 - Demonstrates positioning annotation elements on specific map locations.
 - Illustrates how annotations can be used to present contextual geographic information.
-- Uses the sample implementation hosted in `AddingAnnotation/Pages/Home.razor`.
+- Uses the sample implementation hosted in `Pages/Home.razor`.
 - Demonstrates map visualization enhanced with annotation overlays.
 - Shows how annotation content can be integrated into a Blazor WebAssembly Maps application.
 - Supports displaying custom UI elements as annotation content.
@@ -27,7 +27,7 @@ This sample demonstrates how to use the Syncfusion [Blazor Maps](https://www.syn
 1. Clone or download this repository.
 2. Open the project file:
 
-   `AddingAnnotation/AddingAnnotation.csproj`
+   `AddingAnnotation.csproj`
 
 3. Restore NuGet packages.
 4. Build the project.
