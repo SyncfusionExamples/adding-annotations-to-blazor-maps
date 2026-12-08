@@ -1,4 +1,4 @@
-using AddingAnnotation.Client;
+using AddingAnnotation;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 using Syncfusion.Blazor;
